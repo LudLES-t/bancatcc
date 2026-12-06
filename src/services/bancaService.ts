@@ -1,0 +1,1 @@
+export { bancaService } from './index';

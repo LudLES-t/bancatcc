@@ -1,0 +1,1 @@
+export { periodoService } from './index';

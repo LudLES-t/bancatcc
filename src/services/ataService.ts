@@ -1,0 +1,1 @@
+export { ataService } from './index';

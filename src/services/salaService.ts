@@ -1,0 +1,1 @@
+export { salaService } from './index';

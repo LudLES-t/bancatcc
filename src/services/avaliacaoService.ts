@@ -1,0 +1,1 @@
+export { avaliacaoService } from './index';

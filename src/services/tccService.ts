@@ -1,0 +1,1 @@
+export { tccService } from './index';

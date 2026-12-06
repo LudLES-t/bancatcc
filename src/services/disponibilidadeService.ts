@@ -1,0 +1,1 @@
+export { disponibilidadeService } from './index';

@@ -1,0 +1,1 @@
+export { arquivoService } from './index';

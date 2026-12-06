@@ -1,0 +1,1 @@
+export { membroService } from './index';

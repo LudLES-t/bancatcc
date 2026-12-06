@@ -1,0 +1,1 @@
+export { alunoService } from './index';

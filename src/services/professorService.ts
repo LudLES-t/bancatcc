@@ -1,0 +1,1 @@
+export { professorService } from './index';
