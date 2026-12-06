@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="d-flex align-items-center justify-content-center gap-3 py-5 text-muted"><div className="spinner-border text-primary" role="status"/><span>Carregando dados...</span></div>; }
