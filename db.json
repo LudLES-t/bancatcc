@@ -1,0 +1,383 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Mariana Oliveira",
+      "email": "mariana@univ.edu.br",
+      "senha": "123",
+      "perfil": "ALUNO",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    },
+    {
+      "id": 2,
+      "nome": "Bruno Almeida",
+      "email": "bruno@univ.edu.br",
+      "senha": "123",
+      "perfil": "ALUNO",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    },
+    {
+      "id": 3,
+      "nome": "Carlos Lima",
+      "email": "carlos@univ.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    },
+    {
+      "id": 4,
+      "nome": "Marta Alves",
+      "email": "marta@univ.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    },
+    {
+      "id": 5,
+      "nome": "Rafael Dias",
+      "email": "rafael@univ.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    },
+    {
+      "id": 6,
+      "nome": "Paula Rocha",
+      "email": "paula@univ.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    },
+    {
+      "id": 7,
+      "nome": "Helena Costa",
+      "email": "helena@univ.edu.br",
+      "senha": "123",
+      "perfil": "COORDENADOR",
+      "ativo": true,
+      "criadoEm": "2026-07-01T09:00:00"
+    }
+  ],
+  "cursos": [
+    {
+      "id": 1,
+      "nome": "Ciência da Computação",
+      "codigo": "CCO",
+      "coordenadorId": 7
+    },
+    {
+      "id": 2,
+      "nome": "Sistemas de Informação",
+      "codigo": "SIN",
+      "coordenadorId": 7
+    }
+  ],
+  "alunos": [
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "cursoId": 1,
+      "matricula": "202201001"
+    },
+    {
+      "id": 2,
+      "usuarioId": 2,
+      "cursoId": 1,
+      "matricula": "202201002"
+    }
+  ],
+  "professores": [
+    {
+      "id": 1,
+      "usuarioId": 3,
+      "siape": "100101",
+      "titulacao": "DOUTOR",
+      "areaAtuacao": "Inteligência Artificial",
+      "externo": false,
+      "instituicaoOrigem": "Universidade Exemplo"
+    },
+    {
+      "id": 2,
+      "usuarioId": 4,
+      "siape": "100102",
+      "titulacao": "DOUTOR",
+      "areaAtuacao": "Engenharia de Software",
+      "externo": false,
+      "instituicaoOrigem": "Universidade Exemplo"
+    },
+    {
+      "id": 3,
+      "usuarioId": 5,
+      "siape": "100103",
+      "titulacao": "MESTRE",
+      "areaAtuacao": "Segurança da Informação",
+      "externo": false,
+      "instituicaoOrigem": "Universidade Exemplo"
+    },
+    {
+      "id": 4,
+      "usuarioId": 6,
+      "siape": "100104",
+      "titulacao": "MESTRE",
+      "areaAtuacao": "Ciência de Dados",
+      "externo": true,
+      "instituicaoOrigem": "UFG"
+    }
+  ],
+  "periodos": [
+    {
+      "id": 1,
+      "descricao": "2026-2",
+      "inicioAgendamento": "2026-10-01",
+      "fimAgendamento": "2026-12-20",
+      "prazoEnvioPreBanca": "2026-12-15",
+      "prazoEnvioVersaoFinal": "2027-01-20"
+    }
+  ],
+  "salas": [
+    {
+      "id": 1,
+      "nome": "C-204",
+      "bloco": "C",
+      "capacidade": 34,
+      "possuiProjetor": true
+    },
+    {
+      "id": 2,
+      "nome": "C-205",
+      "bloco": "C",
+      "capacidade": 28,
+      "possuiProjetor": true
+    },
+    {
+      "id": 3,
+      "nome": "A-101",
+      "bloco": "A",
+      "capacidade": 40,
+      "possuiProjetor": false
+    }
+  ],
+  "disponibilidades": [
+    {
+      "id": 1,
+      "professorId": 1,
+      "inicio": "2026-12-08T08:00:00",
+      "fim": "2026-12-08T13:00:00"
+    },
+    {
+      "id": 2,
+      "professorId": 2,
+      "inicio": "2026-12-08T08:00:00",
+      "fim": "2026-12-08T13:00:00"
+    },
+    {
+      "id": 3,
+      "professorId": 3,
+      "inicio": "2026-12-08T08:00:00",
+      "fim": "2026-12-08T13:00:00"
+    }
+  ],
+  "tccs": [
+    {
+      "id": 1,
+      "alunoId": 1,
+      "orientadorId": 1,
+      "coorientadorId": null,
+      "periodoId": 1,
+      "titulo": "Classificação de imagens de raio-X com redes neurais convolucionais",
+      "resumo": "Aplicação de modelos de aprendizado profundo para auxiliar na classificação de exames de imagem.",
+      "palavrasChave": "IA; visão computacional; saúde",
+      "status": "APTO_BANCA",
+      "criadoEm": "2026-08-15T13:00:00"
+    },
+    {
+      "id": 2,
+      "alunoId": 2,
+      "orientadorId": 2,
+      "coorientadorId": 3,
+      "periodoId": 1,
+      "titulo": "Recomendação de disciplinas optativas com aprendizado de máquina",
+      "resumo": "Sistema de recomendação para apoiar alunos no planejamento da graduação.",
+      "palavrasChave": "recomendação; educação; dados",
+      "status": "AGENDADO",
+      "criadoEm": "2026-08-18T16:00:00"
+    },
+    {
+      "id": 3,
+      "alunoId": 1,
+      "orientadorId": 1,
+      "coorientadorId": null,
+      "periodoId": 1,
+      "titulo": "Detecção de fraudes em compras com modelos supervisionados",
+      "resumo": "Proposta de classificação e análise de padrões em dados de transações.",
+      "palavrasChave": "fraudes; aprendizado de máquina",
+      "status": "EM_ANDAMENTO",
+      "criadoEm": "2026-11-01T12:00:00"
+    }
+  ],
+  "arquivos": [
+    {
+      "id": 1,
+      "tccId": 1,
+      "enviadoPor": 1,
+      "tipo": "PRE_BANCA",
+      "versao": 1,
+      "nomeOriginal": "tcc_mariana_v1.pdf",
+      "caminhoStorage": "metadados://tcc_mariana_v1.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 2870000,
+      "enviadoEm": "2026-11-15T11:00:00",
+      "status": "REJEITADO",
+      "observacao": "Ajustar metodologia e referências."
+    },
+    {
+      "id": 2,
+      "tccId": 1,
+      "enviadoPor": 1,
+      "tipo": "PRE_BANCA",
+      "versao": 2,
+      "nomeOriginal": "tcc_mariana_v2.pdf",
+      "caminhoStorage": "metadados://tcc_mariana_v2.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 4280000,
+      "enviadoEm": "2026-11-20T13:00:00",
+      "status": "APROVADO_ORIENTADOR",
+      "observacao": "Versão aprovada para a banca."
+    },
+    {
+      "id": 3,
+      "tccId": 2,
+      "enviadoPor": 2,
+      "tipo": "PRE_BANCA",
+      "versao": 1,
+      "nomeOriginal": "tcc_bruno_v1.pdf",
+      "caminhoStorage": "metadados://tcc_bruno_v1.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 2900000,
+      "enviadoEm": "2026-11-20T08:00:00",
+      "status": "APROVADO_ORIENTADOR",
+      "observacao": ""
+    },
+    {
+      "id": 4,
+      "tccId": 3,
+      "enviadoPor": 1,
+      "tipo": "PRE_BANCA",
+      "versao": 1,
+      "nomeOriginal": "tcc_fraudes_v1.pdf",
+      "caminhoStorage": "metadados://tcc_fraudes_v1.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 1250000,
+      "enviadoEm": "2026-12-01T08:00:00",
+      "status": "PENDENTE",
+      "observacao": ""
+    }
+  ],
+  "bancas": [
+    {
+      "id": 1,
+      "tccId": 1,
+      "salaId": 1,
+      "arquivoAvaliadoId": 2,
+      "dataHoraInicio": "2026-12-08T10:00:00",
+      "duracaoMinutos": 90,
+      "modalidade": "PRESENCIAL",
+      "linkRemoto": "",
+      "status": "SOLICITADA",
+      "criadoEm": "2026-11-25T10:00:00"
+    },
+    {
+      "id": 2,
+      "tccId": 2,
+      "salaId": 2,
+      "arquivoAvaliadoId": 3,
+      "dataHoraInicio": "2026-12-12T16:00:00",
+      "duracaoMinutos": 90,
+      "modalidade": "HIBRIDA",
+      "linkRemoto": "https://meet.google.com/abc-defg-hij",
+      "status": "CONFIRMADA",
+      "criadoEm": "2026-11-28T13:00:00"
+    }
+  ],
+  "membrosBanca": [
+    {
+      "id": 1,
+      "bancaId": 1,
+      "professorId": 1,
+      "papel": "PRESIDENTE",
+      "statusConvite": "PENDENTE"
+    },
+    {
+      "id": 2,
+      "bancaId": 1,
+      "professorId": 2,
+      "papel": "AVALIADOR",
+      "statusConvite": "PENDENTE"
+    },
+    {
+      "id": 3,
+      "bancaId": 1,
+      "professorId": 3,
+      "papel": "AVALIADOR",
+      "statusConvite": "PENDENTE"
+    },
+    {
+      "id": 4,
+      "bancaId": 2,
+      "professorId": 2,
+      "papel": "PRESIDENTE",
+      "statusConvite": "ACEITO"
+    },
+    {
+      "id": 5,
+      "bancaId": 2,
+      "professorId": 1,
+      "papel": "AVALIADOR",
+      "statusConvite": "ACEITO"
+    },
+    {
+      "id": 6,
+      "bancaId": 2,
+      "professorId": 4,
+      "papel": "AVALIADOR",
+      "statusConvite": "ACEITO"
+    }
+  ],
+  "avaliacoes": [],
+  "atas": [],
+  "notificacoes": [
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "bancaId": 1,
+      "tipo": "AGENDAMENTO",
+      "mensagem": "Sua solicitação de banca foi registrada. Aguarde confirmação da coordenação.",
+      "lida": false,
+      "enviadaEm": "2026-11-25T10:01:00"
+    },
+    {
+      "id": 2,
+      "usuarioId": 2,
+      "bancaId": 2,
+      "tipo": "AGENDAMENTO",
+      "mensagem": "Sua banca foi confirmada para 12/12 às 16h.",
+      "lida": false,
+      "enviadaEm": "2026-11-29T14:00:00"
+    },
+    {
+      "id": 3,
+      "usuarioId": 3,
+      "bancaId": 1,
+      "tipo": "ENVIO_ARQUIVO",
+      "mensagem": "Uma versão pré-banca de TCC aguarda sua revisão.",
+      "lida": false,
+      "enviadaEm": "2026-12-01T09:00:00"
+    }
+  ]
+}
